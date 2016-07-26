@@ -1,1 +1,1 @@
-# Softwares installation
+# Software installation
